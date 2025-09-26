@@ -1,0 +1,16 @@
+# Config with hard-coded keys (per user request)
+
+FINNHUB_API_KEY = "d2v49u1r01qq994i3ub0d2v49u1r01qq994i3ubg"
+
+APCA_API_KEY_ID = "PKXB8N50RX1YLX2N39AE"
+APCA_API_SECRET_KEY = "3IGZrOtdWnuOCNGOVAYfGTCaccZh7h0tPDmNvFHq"
+APCA_PAPER_BASE_URL = "https://paper-api.alpaca.markets"
+APCA_DATA_BASE_URL = "https://data.alpaca.markets"
+
+SYMBOLS = ["AAPL","NVDA","MSFT","SPY"]
+SMA_FAST = 20
+SMA_SLOW = 50
+DOLLAR_PER_TRADE = 200.0
+MAX_POSITIONS = 2
+POLL_SECONDS = 5
+EOD_LIQUIDATE_MINUTES = 5
